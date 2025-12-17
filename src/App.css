@@ -1,0 +1,38 @@
+.main {
+  margin: 50px auto;
+  width: 800px;
+  height: 75vh;
+  border: 2px double rgb(0, 60, 255);
+  border-radius: 10px;
+  text-align: center;
+  color: cornflowerblue;
+}
+.accordion-item {
+  width: 70%;
+  height: 35px;
+  margin: auto;
+  border: 1px solid #ddd;
+  margin-bottom: 40px;
+  border-radius: 8px;
+  padding: 5px 0;
+  overflow: hidden;
+  
+}
+.accordion-title {
+  text-transform: uppercase;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.5s;
+}
+.accordion-title:hover {
+  color: red;
+}
+.accordion-content {
+  background-color: red;
+  color: white;
+  padding: 2px;
+}
+.accordion-item.active {
+  border-color: red;
+  background-color: #eff8c1;
+}
